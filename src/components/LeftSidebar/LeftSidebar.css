@@ -1,0 +1,158 @@
+.ls {
+  background-color: #001030;
+  color: white;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.ls-top {
+  padding: 20px;
+}
+
+.ls-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ls-nav .logo {
+  max-width: 140px;
+}
+
+.ls-nav .menu {
+  position: relative;
+  padding: 10px 0px;
+}
+
+.ls-nav .menu img {
+  max-height: 20px;
+  opacity: 0.7;
+  cursor: pointer;
+}
+
+.menu .sub-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 130px;
+  padding: 16px;
+  border-radius: 5px;
+  background-color: white;
+  color: black;
+  display: none;
+  z-index: 10;
+}
+
+.sub-menu hr {
+  border: none;
+  height: 1px;
+  background: #a4a4a4;
+  margin: 8px 0px;
+}
+
+.sub-menu p {
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.menu:hover .sub-menu,
+.menu.open .sub-menu {
+  display: block;
+}
+
+.ls-search {
+  background-color: #002670;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  margin-top: 20px;
+}
+
+.ls-search img {
+  width: 16px;
+  flex-shrink: 0;
+}
+
+.ls-search input {
+  background-color: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 12px;
+  width: 100%;
+  min-width: 0;
+}
+
+.ls-search input::placeholder {
+  color: #c8c8c8;
+}
+
+.ls-list {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.friends {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.friends img {
+  width: 35px;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.friends div {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1;
+}
+
+.friends p,
+.friends span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.friends span {
+  color: #9f9f9f;
+  font-size: 11px;
+}
+
+.friends:hover {
+  background-color: #077dff;
+}
+
+.friends:hover span {
+  color: white;
+}
+
+.friends.border img {
+  border: 3px solid #07fff3;
+}
+
+.friends.border div span {
+  color: #07fff3;
+}
+
+@media (max-width: 900px) {
+  .ls {
+    width: 100%;
+    height: 100%;
+  }
+}
